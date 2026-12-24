@@ -1,0 +1,7 @@
+mss>=9
+Pillow>=10
+requests>=2.30
+numpy
+sounddevice
+soundcard
+comtypes
